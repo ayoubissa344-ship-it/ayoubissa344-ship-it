@@ -47,16 +47,7 @@ Some of my research is already published; the full record is on ORCID. A curated
 
 ## 04. Areas of Interest
 
-- AI engineering
-- Systems architecture
-- Cybersecurity
-- Formal methods and verification
-- Static analysis
-- Computational physics
-- Performance engineering
-- Theoretical physics
-- Advanced mathematics
-- Software engineering
+AI engineering • Systems architecture • Cybersecurity • Formal methods and verification • Static analysis • Computational physics • Performance engineering • Theoretical physics • Advanced mathematics • Software engineering
 
 ## 05. Technologies
 
