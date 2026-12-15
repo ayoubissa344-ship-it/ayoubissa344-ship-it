@@ -1,4 +1,4 @@
- **Hello, I'm Ayoub**
+# Hello, I'm Ayoub 🍄
 
 ## Independent Multidisciplinary Researcher
 
