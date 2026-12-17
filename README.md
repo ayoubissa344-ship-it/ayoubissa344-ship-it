@@ -10,7 +10,7 @@ I question what others take for granted, build what others find needlessly compl
   <a href="https://medium.com/@ayoubissa209"><img src="https://img.shields.io/badge/Medium-@ayoubissa209-000000?logo=medium&logoColor=white"/></a>
   <a href="https://orcid.org/0009-0006-9500-1883"><img src="https://img.shields.io/badge/ORCID-0009--0006--9500--1883-A6CE39?logo=orcid&logoColor=white"/></a>
   <a href="https://discord.com/users/1548682126826807316"><img src="https://img.shields.io/badge/Discord-Contact-5865F2?logo=discord&logoColor=white"/></a>
-  <a href="mailto:ayoubissa344@gmail.com"><img src="https://img.shields.io/badge/Email-ayoubissa344@gmail.com-EA4335?logo=gmail&logoColor=white"/></a>
+  <a href="mailto:ayoubissa209@gmail.com"><img src="https://img.shields.io/badge/Email-ayoubissa209@gmail.com-EA4335?logo=gmail&logoColor=white"/></a>
 </p>
 
 ---
